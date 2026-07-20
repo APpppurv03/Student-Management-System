@@ -1,11 +1,10 @@
-function showMessage(){
+function login() {
+    let username = document.getElementById("username").value;
+    let password = document.getElementById("password").value;
 
-    alert("Welcome to Student Management System");
-
-}
-
-function login(){
-
-    alert("Login Successful");
-
+    if(username === "" || password === ""){
+        alert("Please fill all fields");
+    } else {
+        alert("Login Successful");
+    }
 }
